@@ -1,17 +1,7 @@
 This page hosts high resolution of the main features of the [Globe of Economic Complexity](http://globe.cid.harvard.edu).
 
-#### Main view
-
-<a href="images/preview.png"><img src='images/preview.png'></a>
-
-#### 3D Globe
-
-#### 2D Geo Map
-
-#### 2D Stacked Map
-
-#### 3D Product Space
-
-#### 2D Product Space
-
-#### 2D Stacked Product Space
+<a href="img/screen1.png"><img src='img/screen1.png'></a>
+<a href="img/screen2.png"><img src='img/screen2.png'></a>
+<a href="img/screen3.png"><img src='img/screen3.png'></a>
+<a href="img/screen4.png"><img src='img/screen4.png'></a>
+<a href="img/screen5.png"><img src='img/screen5.png'></a>
