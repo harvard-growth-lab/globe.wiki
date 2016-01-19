@@ -19,3 +19,10 @@ This page hosts high resolution of the main features of the [Globe of Economic C
 <a href="img/10.png"><img src='img/10.png'></a>
 <a href="img/11.png"><img src='img/11.png'></a>
 <a href="img/12.png"><img src='img/12.png'></a>
+<a href="img/13.png"><img src='img/13.png'></a>
+<a href="img/14.png"><img src='img/14.png'></a>
+<a href="img/15.png"><img src='img/15.png'></a>
+<a href="img/16.png"><img src='img/16.png'></a>
+<a href="img/17.png"><img src='img/17.png'></a>
+<a href="img/18.png"><img src='img/18.png'></a>
+<a href="img/19.png"><img src='img/19.png'></a>
