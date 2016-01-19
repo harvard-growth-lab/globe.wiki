@@ -10,7 +10,6 @@ This page hosts high resolution of the main features of the [Globe of Economic C
 <a href="img/01.png"><img src='img/01.png'></a>
 <a href="img/02.png"><img src='img/02.png'></a>
 <a href="img/03.png"><img src='img/03.png'></a>
-<a href="img/04.png"><img src='img/04.png'></a>
 <a href="img/05.png"><img src='img/05.png'></a>
 <a href="img/06.png"><img src='img/06.png'></a>
 <a href="img/07.png"><img src='img/07.png'></a>
